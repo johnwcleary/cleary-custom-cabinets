@@ -60,6 +60,20 @@ test('404 page has one h1 and a 404 status', async ({ page }) => {
   await expect(page.locator('h1')).toHaveCount(1);
 });
 
+// Bing warns about titles past about 65 characters and descriptions of 160 or more; Google cuts both off near there.
+// Titles and descriptions come from Storyblok, so a long one entered there shows up here.
+test('titles and descriptions fit in search results', async ({ page }) => {
+  const bad: string[] = [];
+  for (const r of routes()) {
+    await page.goto(r.path);
+    const title = await page.title();
+    const description = (await page.locator('meta[name="description"]').getAttribute('content')) ?? '';
+    if (title.length > 65) bad.push(`${r.path}: title is ${title.length} characters: ${title}`);
+    if (description.length >= 160 || description.length < 50) bad.push(`${r.path}: description is ${description.length} characters`);
+  }
+  expect(bad).toEqual([]);
+});
+
 // Pages are canonical with a trailing slash (sitemap, <link rel="canonical">); a link without one costs a redirect.
 test('internal page links end in a slash', async ({ page }) => {
   const bad: string[] = [];
