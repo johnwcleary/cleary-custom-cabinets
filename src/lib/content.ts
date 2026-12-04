@@ -5,8 +5,8 @@ export type GalleryItem = CollectionEntry<'gallery'>;
 export type BrandGroup = CollectionEntry<'brands'>;
 export type Post = CollectionEntry<'blog'>;
 
-export const serviceHref = (slug: string) => `/cabinets/${slug}`;
-export const postHref = (post: Post) => `/blog/${post.id}`;
+export const serviceHref = (slug: string) => `/cabinets/${slug}/`;
+export const postHref = (post: Post) => `/blog/${post.id}/`;
 
 export async function getServices(): Promise<Service[]> {
   return (await getCollection('services')).sort((a, b) => a.data.order - b.data.order);

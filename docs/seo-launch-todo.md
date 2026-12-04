@@ -1,22 +1,22 @@
 # SEO to-do list for going live
 
-Draft, 10 November 2026. The background for each item is in [seo-audit.md](seo-audit.md). The site moves from Squarespace to the new build on the same domain, so the main job is to make the switch without losing what the old pages rank for, then to build on it.
+Draft, 10 November 2026; live site checked 4 December 2026. The background for each item is in [seo-audit.md](seo-audit.md). The site moves from Squarespace to the new build on the same domain, so the main job is to make the switch without losing what the old pages rank for, then to build on it.
 
 ## Before the switch
 
 Content, in Storyblok:
 
-- [ ] Enter the new page titles and the shorter site description from the tables in the audit.
+- [x] Enter the new page titles and the shorter site description from the tables in the audit. Published 4 December 2026; two differ from the audit: stock kitchens is "Stock and Semi-Custom Kitchen & Bath Cabinets" (only some lines ship fast) and countertops says "Solid Surface" in place of "Corian".
 - [ ] Change "Kraftmaid" to "KraftMaid" in the brand list. The announcement bar takes its spelling from that list.
 - [ ] Have someone from the shop read the four blog posts and correct anything that is wrong for how you work.
 
 Site:
 
-- [ ] Add the redirects from `docs/redirects.md` in the format the host uses. The old site's sitemap lists ten addresses and the table covers all of them.
+- [x] Add the redirects from `docs/redirects.md` in the format the host uses. The old site's sitemap lists ten addresses and the table covers all of them.
 - [ ] Give the contact form its Resend key on the Cloudflare Worker ([hosting.md](hosting.md)) and send a test enquiry to info@clearycustomcabinets.com.
-- [ ] Choose one form of address, with or without the trailing slash, and have the host redirect the other to it.
-- [ ] Check on the host's preview address that a missing page returns a 404 status, and that each old `/cabinets-products/...` address redirects in one step.
-- [ ] Keep the preview address out of Google, with a password or a `noindex` header, so it is not indexed as a copy of the real site.
+- [x] Choose one form of address, with or without the trailing slash, and have the host redirect the other to it. The site uses the trailing slash everywhere (links, canonical, sitemap); Cloudflare sends the other form there with a 307, and a smoke test fails on an internal link without the slash.
+- [x] Check on the host's preview address that a missing page returns a 404 status, and that each old `/cabinets-products/...` address redirects in one step.
+- [x] Keep the preview address out of Google, with a password or a `noindex` header, so it is not indexed as a copy of the real site.
 
 Measuring:
 
@@ -31,10 +31,11 @@ Domain:
 
 ## Launch day
 
-- [ ] Point the domain at the new host. `clearycustomcabinets.com` already redirects to `www`, and that has to keep working, with HTTPS on both.
+- [x] Point the domain at the new host. `clearycustomcabinets.com` already redirects to `www`, and that has to keep working, with HTTPS on both.
+- [ ] Turn on **Always Use HTTPS** in Cloudflare (the domain → SSL/TLS → Edge Certificates). On 4 December `http://www.clearycustomcabinets.com/` still served the page instead of redirecting to `https://`.
 - [ ] Open the home page, one cabinet page and one blog post on the live domain. Each should load, and its canonical link should start with `https://www.clearycustomcabinets.com/`.
-- [ ] Open every old address in the redirects table and confirm it lands on the right new page.
-- [ ] Confirm `/robots.txt` and `/sitemap-index.xml` load.
+- [x] Open every old address in the redirects table and confirm it lands on the right new page.
+- [x] Confirm `/robots.txt` and `/sitemap-index.xml` load.
 - [ ] In Search Console, submit `/sitemap-index.xml` and remove the old Squarespace sitemap.
 - [ ] In Search Console's URL Inspection, request indexing for the home page, `/blog` and the four posts. Google limits these to about ten a day, so do the cabinet pages the next day.
 - [ ] Run the home page and one post through Google's Rich Results Test and confirm it finds the business entry and the blog post entry.

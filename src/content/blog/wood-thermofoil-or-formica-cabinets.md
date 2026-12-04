@@ -35,4 +35,4 @@ For a traditional kitchen with raised-panel or Shaker doors, wood is the natural
 
 A kitchen can also use more than one, with wood on the island and thermofoil on the perimeter, for example.
 
-These are easier to judge in person than in photos. Come by the showroom at 794 South Broadway in Hicksville, or [send us a note](/contact) about your project.
+These are easier to judge in person than in photos. Come by the showroom at 794 South Broadway in Hicksville, or [send us a note](/contact/) about your project.

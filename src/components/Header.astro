@@ -13,7 +13,8 @@ const gallery = await getAllGallery();
 const brands = (await getBrandGroups()).flatMap((g) => g.data.items.map((b) => b.name));
 const announcement = sentenceCase(site.announcement || site.serviceArea, brands);
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
-const current = (href: string) => (path === href ? 'page' : undefined);
+// Links end in a slash (the canonical form); the page's own path may or may not, so compare without it.
+const current = (href: string) => (path === (href.replace(/\/$/, '') || '/') ? 'page' : undefined);
 // On the home page the header lies over the opening photos, see-through with white words, until the page is scrolled.
 const over = path === '/';
 ---
@@ -50,9 +51,9 @@ const over = path === '/';
             </ul>
           </div>
         </li>
-        <li><a href="/about" class="nav-link tap" aria-current={current('/about')}>About</a></li>
-        <li><a href="/blog" class="nav-link tap" aria-current={current('/blog')}>Blog</a></li>
-        <li><a href="/contact" class="nav-link tap" aria-current={current('/contact')}>Contact</a></li>
+        <li><a href="/about/" class="nav-link tap" aria-current={current('/about/')}>About</a></li>
+        <li><a href="/blog/" class="nav-link tap" aria-current={current('/blog/')}>Blog</a></li>
+        <li><a href="/contact/" class="nav-link tap" aria-current={current('/contact/')}>Contact</a></li>
       </ul>
     </nav>
     <SocialLinks class="head-social ml-auto hidden lg:flex" />
@@ -64,9 +65,9 @@ const over = path === '/';
     <nav aria-label="Main (mobile)" class="frame py-4">
       <ul class="text-[1.375rem] font-medium">
         {services.map((s) => <li><a href={serviceHref(s.data.slug)} class="nav-link tap w-full" aria-current={current(serviceHref(s.data.slug))}>{s.data.shortName ?? s.data.title}</a></li>)}
-        <li class="mt-4"><a href="/about" class="nav-link tap w-full" aria-current={current('/about')}>About</a></li>
-        <li><a href="/blog" class="nav-link tap w-full" aria-current={current('/blog')}>Blog</a></li>
-        <li><a href="/contact" class="nav-link tap w-full" aria-current={current('/contact')}>Contact</a></li>
+        <li class="mt-4"><a href="/about/" class="nav-link tap w-full" aria-current={current('/about/')}>About</a></li>
+        <li><a href="/blog/" class="nav-link tap w-full" aria-current={current('/blog/')}>Blog</a></li>
+        <li><a href="/contact/" class="nav-link tap w-full" aria-current={current('/contact/')}>Contact</a></li>
       </ul>
       <SocialLinks labels class="social-list mt-4 flex flex-col text-[1.125rem]" />
     </nav>

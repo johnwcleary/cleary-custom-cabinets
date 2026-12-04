@@ -33,4 +33,4 @@ Start with the look. If you want a flush, furniture-like front, that's inset. If
 
 Then think about storage. In a small kitchen, a galley in a cape for instance, the extra drawer width of frameless is worth having. In a big room it matters less.
 
-We build all three in our shop in Hicksville. Our [custom kitchens and baths](/cabinets/custom-kitchens-baths) page has photos of inset and frameless kitchens we've made, and you can [contact us](/contact) to set up a free design consultation.
+We build all three in our shop in Hicksville. Our [custom kitchens and baths](/cabinets/custom-kitchens-baths/) page has photos of inset and frameless kitchens we've made, and you can [contact us](/contact/) to set up a free design consultation.

@@ -46,4 +46,4 @@ Laminate, which many people call Formica after the best-known brand, costs the l
 | Wood | Oil or refinish | Standing water |
 | Laminate | Cleaning only | Hot pans, chips |
 
-Many kitchens use two materials. One of the kitchens on our [custom kitchens and baths](/cabinets/custom-kitchens-baths) page pairs marble with walnut. Our [countertops page](/cabinets/countertops) has more photos, and you can [contact us](/contact) to talk through your project.
+Many kitchens use two materials. One of the kitchens on our [custom kitchens and baths](/cabinets/custom-kitchens-baths/) page pairs marble with walnut. Our [countertops page](/cabinets/countertops/) has more photos, and you can [contact us](/contact/) to talk through your project.

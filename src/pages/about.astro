@@ -22,7 +22,7 @@ const others = photos.filter((p) => p !== exterior);
     <div>
       <h1 id="page-title" class="page-title mb-3">About {site.name}</h1>
       <div class="lead [&>p+p]:mt-3"><Content /></div>
-      {h.showroomButton && <p class="mt-4"><a href="/contact" class="btn">{h.showroomButton}</a></p>}
+      {h.showroomButton && <p class="mt-4"><a href="/contact/" class="btn">{h.showroomButton}</a></p>}
     </div>
     {exterior && <Fig image={exterior.image} caption={exterior.caption} ratio="16 / 10" group="about" eager hideCaption sizes="(min-width: 1024px) 45vw, 92vw" />}
   </section>

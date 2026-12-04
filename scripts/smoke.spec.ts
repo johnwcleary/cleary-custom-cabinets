@@ -60,6 +60,21 @@ test('404 page has one h1 and a 404 status', async ({ page }) => {
   await expect(page.locator('h1')).toHaveCount(1);
 });
 
+// Pages are canonical with a trailing slash (sitemap, <link rel="canonical">); a link without one costs a redirect.
+test('internal page links end in a slash', async ({ page }) => {
+  const bad: string[] = [];
+  for (const r of routes()) {
+    await page.goto(r.path);
+    const hrefs = await page.$$eval('a[href^="/"]', (as) => as.map((a) => a.getAttribute('href')!));
+    for (const href of hrefs) {
+      const path = href.split(/[?#]/)[0];
+      if (path.startsWith('/_astro/') || path.startsWith('/api/') || /\.[a-z0-9]+$/i.test(path)) continue;
+      if (!path.endsWith('/')) bad.push(`${r.path}: ${href}`);
+    }
+  }
+  expect([...new Set(bad)]).toEqual([]);
+});
+
 test('keyboard: skip link, nav and visible focus', async ({ page }) => {
   await page.goto('/');
   await page.keyboard.press('Tab');

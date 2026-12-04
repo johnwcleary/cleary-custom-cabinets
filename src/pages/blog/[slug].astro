@@ -38,7 +38,7 @@ const schema = postSchema(Astro.site!, {
   <!-- The post on the left; on a wide screen the form keeps its usual place on the right and stays in view. -->
   <div class="frame section grid grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,1fr)_25rem] lg:gap-x-10 xl:grid-cols-[minmax(0,1fr)_27rem]">
     <article aria-labelledby="page-title">
-      <p class="mb-2"><a href="/blog" class="ulink tap">Blog</a></p>
+      <p class="mb-2"><a href="/blog/" class="ulink tap">Blog</a></p>
       <h1 id="page-title" class="page-title mb-2">{p.title}</h1>
       <p class="mb-4 text-muted">
         <time datetime={p.date.toISOString().slice(0, 10)}>{formatDate(p.date)}</time>
