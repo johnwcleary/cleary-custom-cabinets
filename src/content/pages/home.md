@@ -1,6 +1,6 @@
 ---
 title: "Home"
-seoTitle: "Stock and Custom Cabinets for the quality and service you deserve"
+seoTitle: "Custom & Stock Cabinets, Hicksville, Long Island"
 heroImage: "../../assets/home/01-custom-kitchens-and-baths.jpg"
 heroCaption: "Custom Kitchens and Baths"
 heroTitle: "Custom & Stock Cabinetry"

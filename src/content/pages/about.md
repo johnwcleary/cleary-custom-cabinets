@@ -1,6 +1,6 @@
 ---
 title: "About"
-seoTitle: "About Cleary Custom Cabinets. Cleary Custom Cabinets Showroom. Links for Cleary Custom Cabinets."
+seoTitle: "About Our Family Cabinet Shop in Hicksville, NY"
 photos:
   - image: "../../assets/about/01-our-small-business-at-794-south-broadway-hicksville-ny.jpg"
     caption: "Our Small Business at 794 South Broadway, Hicksville, NY"

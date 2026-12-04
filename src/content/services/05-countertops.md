@@ -22,6 +22,6 @@ brands:
     url: "https://www.wilsonart.com/solid-surfaces"
     about: "Solid Surface that joins with nearly invisible seams and can be shaped into sinks, for counters and vanities that read as one piece."
 heroImage: "../../assets/gallery/countertops/gray-veined-quartz-island-and-backsplash-msi.jpg"
-seoTitle: "Countertops in Quartz, Granite, Corian, Formica or Butcher Block for any application."
+seoTitle: "Quartz, Granite & Solid Surface Countertops"
 legacyPath: "/cabinets-products/countertops"
 ---

@@ -19,6 +19,6 @@ brands:
     url: "https://www.wolfhomeproducts.com/wolfclassic"
     about: "Plywood sides and shelves, solid wood dovetail drawers and soft-close doors and drawers, in eight door styles. Priced for value and quick to ship."
 heroImage: "../../assets/gallery/stock-kitchens-baths/04-two-tone-painted-cabinets-with-quartz-counters.jpg"
-seoTitle: "Stock Kitchen and Bath Cabinets. Some cabinets ready for quick delivery."
+seoTitle: "Stock and Semi-Custom Kitchen & Bath Cabinets"
 legacyPath: "/cabinets-products/stock-kitchens-baths"
 ---

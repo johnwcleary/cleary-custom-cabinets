@@ -6,6 +6,6 @@ order: 7
 intro: ""
 closing: ""
 heroImage: "../../assets/gallery/quick-ship-vanities/06-theodora.jpg"
-seoTitle: "Quick Ship Vanity Cabinets"
+seoTitle: "Quick Ship Bathroom Vanities"
 legacyPath: "/cabinets-products/quick-ship-vanity-cabinets"
 ---

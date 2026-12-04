@@ -6,6 +6,6 @@ order: 4
 intro: "We will build to plan in any medium you specify or we will design the cabinetry your business requires. Tap into our decades of experience."
 closing: "Cabinetry in formica, thermofoil or wood, counters in Solid Surface, stone or laminate will be designed to serve your business needs perfectly."
 heroImage: "../../assets/gallery/medical-commercial/medical-office-entry-and-reception-desk.jpg"
-seoTitle: "Custom laminate, thermofoil or wood cabinets made for any business to any specification."
+seoTitle: "Custom Medical & Commercial Cabinets, Long Island"
 legacyPath: "/cabinets-products/medical-retail"
 ---

@@ -7,7 +7,7 @@ intro: "When you can’t find exactly what you’re looking for, look to us. We 
 closing: "Whether you choose wood, thermofoil or formica, the design options are endless for any room in your home. Let us design just what you have in mind."
 closingAside: "Bring us your design idea and we will bring it to life…"
 heroImage: "../../assets/gallery/wall-units-furniture/navy-wall-unit-with-built-in-desk.jpg"
-seoTitle: "Custom Cabinetry in wood, thermofoil or formica for any room in your home or business."
+seoTitle: "Custom Wall Units & Built-In Furniture"
 legacyPath: "/cabinets-products/wall-units-furniture"
 video:
   title: "Walnut Cabinet with Remote TV Lift"

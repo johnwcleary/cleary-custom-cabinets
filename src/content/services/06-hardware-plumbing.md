@@ -22,6 +22,6 @@ brands:
     url: "https://www.kohler.com/en"
     about: "Kitchen and bath sinks and faucets, from workstation sinks with fitted cutting boards to designer collections like Castia by Studio McGee."
 heroImage: "../../assets/gallery/hardware-plumbing/polished-nickel-pulls-and-knobs-belwith-keeler.jpg"
-seoTitle: "Handles, knobs, sinks, faucets, cabinet accessories for organization."
+seoTitle: "Cabinet Hardware, Sinks & Faucets"
 legacyPath: "/cabinets-products/hardware-plumbing"
 ---
