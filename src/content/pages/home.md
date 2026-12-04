@@ -1,6 +1,6 @@
 ---
 title: "Home"
-seoTitle: "Custom & Stock Cabinets, Hicksville, Long Island"
+seoTitle: "Cleary Custom Cabinets, Hicksville, Long Island"
 heroImage: "../../assets/home/01-custom-kitchens-and-baths.jpg"
 heroCaption: "Custom Kitchens and Baths"
 heroTitle: "Custom & Stock Cabinetry"
